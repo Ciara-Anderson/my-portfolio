@@ -59,6 +59,7 @@ p {
 @media (min-width: 600px) {
   nav {
     flex-direction: row;
+    text-align: center;
   }
 }
 
